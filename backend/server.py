@@ -29,28 +29,28 @@ db = client[os.environ['DB_NAME']]
 NETWORKS = {
     "ethereum": {
         "name": "Ethereum Mainnet",
-        "rpc_url": "https://eth.llamarpc.com",
+        "rpc_url": "https://rpc.ankr.com/eth",
         "chain_id": 1,
         "currency": "ETH",
         "explorer": "https://etherscan.io"
     },
     "polygon": {
         "name": "Polygon",
-        "rpc_url": "https://polygon.llamarpc.com", 
+        "rpc_url": "https://rpc.ankr.com/polygon", 
         "chain_id": 137,
         "currency": "MATIC",
         "explorer": "https://polygonscan.com"
     },
     "arbitrum": {
         "name": "Arbitrum One",
-        "rpc_url": "https://arb1.arbitrum.io/rpc",
+        "rpc_url": "https://rpc.ankr.com/arbitrum",
         "chain_id": 42161,
         "currency": "ETH",
         "explorer": "https://arbiscan.io"
     },
     "optimism": {
         "name": "Optimism",
-        "rpc_url": "https://mainnet.optimism.io",
+        "rpc_url": "https://rpc.ankr.com/optimism",
         "chain_id": 10,
         "currency": "ETH",
         "explorer": "https://optimistic.etherscan.io"
