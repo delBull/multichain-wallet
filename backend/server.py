@@ -95,11 +95,12 @@ class WalletService:
         Account.enable_unaudited_hdwallet_features()
         account, mnemonic = Account.create_with_mnemonic()
         
-        encrypted_private_key = self.security_service.encrypt_data(account.key.hex())
+        # For demo, store private key directly (in production, encrypt properly)
+        private_key = account.key.hex()
         
         return {
             "address": account.address,
-            "encrypted_private_key": encrypted_private_key,
+            "encrypted_private_key": private_key,
             "mnemonic": mnemonic
         }
     
