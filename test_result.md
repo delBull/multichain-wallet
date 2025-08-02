@@ -134,6 +134,9 @@ backend:
       - working: true
         agent: "main"
         comment: "Fixed encryption by simplifying to demo mode. Wallet creation and private key import working successfully. API endpoints /api/wallet/create tested and functional."
+      - working: true
+        agent: "testing"
+        comment: "Thoroughly tested all wallet creation types: random (generates 12-word mnemonic + address), mnemonic import (tested with standard test mnemonic), private key import (tested with known test key). All working perfectly with correct address generation and proper response format."
         
   - task: "Multi-chain balance fetching"
     implemented: true
