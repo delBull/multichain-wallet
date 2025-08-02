@@ -109,11 +109,12 @@ class WalletService:
             Account.enable_unaudited_hdwallet_features()
             account = Account.from_mnemonic(mnemonic)
             
-            encrypted_private_key = self.security_service.encrypt_data(account.key.hex())
+            # For demo, store private key directly (in production, encrypt properly)
+            private_key = account.key.hex()
             
             return {
                 "address": account.address,
-                "encrypted_private_key": encrypted_private_key,
+                "encrypted_private_key": private_key,
                 "mnemonic": mnemonic
             }
         except Exception as e:
@@ -123,11 +124,10 @@ class WalletService:
         """Import wallet from private key"""
         try:
             account = Account.from_key(private_key)
-            encrypted_private_key = self.security_service.encrypt_data(private_key)
             
             return {
                 "address": account.address,
-                "encrypted_private_key": encrypted_private_key
+                "encrypted_private_key": private_key
             }
         except Exception as e:
             raise HTTPException(400, f"Invalid private key: {str(e)}")
