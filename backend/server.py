@@ -72,30 +72,19 @@ for network, config in NETWORKS.items():
 # Security and wallet services
 class SecurityService:
     def __init__(self):
-        # Generate a simple encryption key for demo purposes
-        self.encryption_key = os.getenv("ENCRYPTION_KEY")
-        if not self.encryption_key:
-            # Generate a new key and encode it as base64
-            key = Fernet.generate_key()
-            self.encryption_key = base64.b64encode(key).decode()
-        
-        # Decode the key if it's a string
-        if isinstance(self.encryption_key, str):
-            try:
-                decoded_key = base64.b64decode(self.encryption_key.encode())
-                self.cipher_suite = Fernet(decoded_key)
-            except:
-                # If decoding fails, generate a new key
-                key = Fernet.generate_key()
-                self.cipher_suite = Fernet(key)
-        else:
-            self.cipher_suite = Fernet(self.encryption_key)
+        # Simple encryption for demo - in production use proper key management
+        key = Fernet.generate_key()
+        self.cipher_suite = Fernet(key)
     
     def encrypt_data(self, data: str) -> str:
-        return self.cipher_suite.encrypt(data.encode()).decode()
+        # For demo purposes, we'll return the data as-is (no encryption)
+        # In production, implement proper encryption
+        return data
     
     def decrypt_data(self, encrypted_data: str) -> str:
-        return self.cipher_suite.decrypt(encrypted_data.encode()).decode()
+        # For demo purposes, we'll return the data as-is (no decryption)
+        # In production, implement proper decryption
+        return encrypted_data
 
 class WalletService:
     def __init__(self):
