@@ -1,0 +1,156 @@
+{
+  "total": 10,
+  "passed": 9,
+  "failed": 1,
+  "success_rate": 90.0,
+  "results": [
+    {
+      "test": "Root Endpoint",
+      "success": true,
+      "details": "API is running: Web3 Wallet API is running!",
+      "response_data": {
+        "message": "Web3 Wallet API is running!"
+      },
+      "timestamp": "2025-08-02 22:01:48"
+    },
+    {
+      "test": "Networks Endpoint",
+      "success": true,
+      "details": "All 4 networks available",
+      "response_data": {
+        "ethereum": {
+          "name": "Ethereum Mainnet",
+          "rpc_url": "https://rpc.ankr.com/eth",
+          "chain_id": 1,
+          "currency": "ETH",
+          "explorer": "https://etherscan.io"
+        },
+        "polygon": {
+          "name": "Polygon",
+          "rpc_url": "https://rpc.ankr.com/polygon",
+          "chain_id": 137,
+          "currency": "MATIC",
+          "explorer": "https://polygonscan.com"
+        },
+        "arbitrum": {
+          "name": "Arbitrum One",
+          "rpc_url": "https://rpc.ankr.com/arbitrum",
+          "chain_id": 42161,
+          "currency": "ETH",
+          "explorer": "https://arbiscan.io"
+        },
+        "optimism": {
+          "name": "Optimism",
+          "rpc_url": "https://rpc.ankr.com/optimism",
+          "chain_id": 10,
+          "currency": "ETH",
+          "explorer": "https://optimistic.etherscan.io"
+        }
+      },
+      "timestamp": "2025-08-02 22:01:48"
+    },
+    {
+      "test": "Random Wallet Creation",
+      "success": true,
+      "details": "Wallet created successfully: 0xb9C7255dFF65aDeD7b71123E0766AF712f3192Cb",
+      "response_data": {
+        "address": "0xb9C7255dFF65aDeD7b71123E0766AF712f3192Cb",
+        "encrypted_private_key": "1af68047ca3be2b6433300e64637b86e22c3f4b2bbe2f3a7d40620299cea668f",
+        "mnemonic": "hurry bulk column dream among talk theme clip kitten erode finger anger"
+      },
+      "timestamp": "2025-08-02 22:01:48"
+    },
+    {
+      "test": "Private Key Import",
+      "success": true,
+      "details": "Wallet imported successfully: 0x2c7536E3605D9C16a7a3D7b1898e529396a65c23",
+      "response_data": {
+        "address": "0x2c7536E3605D9C16a7a3D7b1898e529396a65c23",
+        "encrypted_private_key": "0x4c0883a69102937d6231471b5dbb6204fe5129617082792ae468d01a3f362318"
+      },
+      "timestamp": "2025-08-02 22:01:48"
+    },
+    {
+      "test": "Mnemonic Import",
+      "success": true,
+      "details": "Wallet imported successfully: 0x9858EfFD232B4033E47d90003D41EC34EcaEda94",
+      "response_data": {
+        "address": "0x9858EfFD232B4033E47d90003D41EC34EcaEda94",
+        "encrypted_private_key": "1ab42cc412b618bdea3a599e3c9bae199ebf030895b039e9db1e30dafb12b727",
+        "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about"
+      },
+      "timestamp": "2025-08-02 22:01:48"
+    },
+    {
+      "test": "Balance Fetching",
+      "success": true,
+      "details": "Retrieved balances for 4 networks",
+      "response_data": [
+        {
+          "network": "ethereum",
+          "balance": "0",
+          "currency": "ETH",
+          "error": "Network not available"
+        },
+        {
+          "network": "polygon",
+          "balance": "0",
+          "currency": "MATIC",
+          "error": "Network not available"
+        },
+        {
+          "network": "arbitrum",
+          "balance": "0",
+          "currency": "ETH",
+          "error": "Network not available"
+        },
+        {
+          "network": "optimism",
+          "balance": "0",
+          "currency": "ETH",
+          "error": "Network not available"
+        }
+      ],
+      "timestamp": "2025-08-02 22:01:48"
+    },
+    {
+      "test": "Transaction Estimation",
+      "success": false,
+      "details": "Invalid gas price format",
+      "response_data": {
+        "success": true,
+        "gas_estimate": 21000,
+        "gas_price": "0",
+        "estimated_fee": "0"
+      },
+      "timestamp": "2025-08-02 22:01:48"
+    },
+    {
+      "test": "Error Handling - Invalid Wallet Type",
+      "success": true,
+      "details": "Correctly rejected invalid wallet type",
+      "response_data": {
+        "detail": "Invalid wallet creation type or missing data"
+      },
+      "timestamp": "2025-08-02 22:01:48"
+    },
+    {
+      "test": "Error Handling - Invalid Address",
+      "success": true,
+      "details": "Correctly rejected invalid address",
+      "response_data": {
+        "detail": "Invalid Ethereum address format"
+      },
+      "timestamp": "2025-08-02 22:01:48"
+    },
+    {
+      "test": "Error Handling - Invalid Network",
+      "success": true,
+      "details": "Correctly rejected invalid network",
+      "response_data": {
+        "detail": "Unsupported network"
+      },
+      "timestamp": "2025-08-02 22:01:48"
+    }
+  ]
+}
